@@ -7,6 +7,8 @@ interface ImportMetaEnv {
   readonly VITE_SUPABASE_URL: string;
   /** Supabase anon key — used with VITE_SUPABASE_URL for public INSERTs. */
   readonly VITE_SUPABASE_ANON_KEY: string;
+  /** Override the homepage explainer MP4 (Supabase Storage). Optional. */
+  readonly VITE_EXPLAINER_VIDEO_URL?: string;
 }
 
 interface ImportMeta {

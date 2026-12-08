@@ -49,6 +49,23 @@ export const JOIN_VENDOR_URL = `${appBase}/join/vendor`;
 // so any stale links carry through.
 export const JOIN_DESIGNER_URL = `${appBase}/join/designer`;
 
+/** Homepage explainer film (3:02).
+ *
+ *  Served from the public `marketing-assets` bucket in Supabase Storage, not
+ *  from /public: the MP4 is ~20 MB, and a binary that size committed to git
+ *  stays in the history permanently — every clone and every Vercel build pays
+ *  for it forever, and GitHub rejects single files over 100 MB outright. The
+ *  poster frame and the caption track are small and are content, so those do
+ *  live in /public alongside the rest of the imagery.
+ *
+ *  Note that serving the video off *.supabase.co requires `media-src` in the
+ *  CSP in vercel.json — without it the directive falls back to `default-src
+ *  'self'` and the browser blocks the file with no visible error but a dead
+ *  player. Env-overridable so a preview build can point at a re-cut. */
+export const EXPLAINER_VIDEO_URL =
+  (import.meta.env.VITE_EXPLAINER_VIDEO_URL as string | undefined) ??
+  "https://hdcyqdxksgnexbtfxsdk.supabase.co/storage/v1/object/public/marketing-assets/credenza-explainer-1080p.mp4";
+
 /** Loops custom-form endpoint for the Week in Design newsletter.
  *  https://loops.so/docs/forms/custom-form — the newsletter-form endpoint is
  *  public by design (no API key), so it is safe to call straight from the
