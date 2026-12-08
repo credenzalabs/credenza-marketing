@@ -8,6 +8,7 @@ import { usePageMeta } from "@/hooks/usePageMeta";
 import { JOIN_VENDOR_URL } from "@/lib/constants";
 import { Hero } from "@/components/sections/home/Hero";
 import { LogoBar } from "@/components/sections/home/LogoBar";
+import { ExplainerSection } from "@/components/sections/home/ExplainerSection";
 import { HowItWorksSection } from "@/components/sections/home/HowItWorksSection";
 import { InterludeBand } from "@/components/sections/home/InterludeBand";
 import { MidPageCTA } from "@/components/sections/home/MidPageCTA";
@@ -48,6 +49,9 @@ export default function Home() {
       <Nav activePage="vendors" ctaHref={JOIN_VENDOR_URL} />
       <Hero />
       <LogoBar />
+      {/* Shares the LogoBar's forest ground on purpose — the two read as one
+          dark chapter, and the ivory film needs the contrast. */}
+      <ExplainerSection />
       <HowItWorksSection />
       <VerificationSection />
       <ForVendors />
