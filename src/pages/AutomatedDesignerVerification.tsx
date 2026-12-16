@@ -49,11 +49,11 @@ const FAQ_ITEMS: Array<{ q: string; a: string }> = [
   },
   {
     q: "How is this different from generic KYC or business verification?",
-    a: "KYC tools verify that a person and a business legally exist. They don't know whether the applicant is an actual interior designer with a real practice, what they sell, or where they ship—the signals that determine whether a trade account is legitimate. Credenza is purpose-built for the design industry, so the engine evaluates the credentials that matter: ASID, AIA, NCIDQ, NKBA, and ICAA memberships; state interior-design and architecture licenses; verified trade references; design-press coverage; showhouse participation; and state resale-certificate validity.",
+    a: "KYC tools verify that a person and a business legally exist. They don't know whether the applicant is an actual interior designer with a real practice, what they sell, or where they ship—the signals that determine whether a trade account is legitimate. Credenza is purpose-built for the design industry, so the engine evaluates the credentials that matter: ASID, NCIDQ, NKBA, ICAA, and RESA memberships; state interior-design and architecture licenses; verified trade references; design-press coverage; showhouse participation; and state resale-certificate validity.",
   },
   {
     q: "What checks does the verification engine actually run?",
-    a: "Nine checks run in parallel against authoritative sources: (1) EIN and business entity validated against IRS records, (2) sales tax ID format and active registration across 28 states, (3) professional memberships in ASID, AIA, NCIDQ, NKBA, and ICAA, (4) website and online presence consistent with an active design practice, (5) Instagram and portfolio evidence of a client-facing practice, (6) state interior-design license in the 8 states with practice acts and NCARB cross-reference for architecture, (7) resale certificate validity and signature, (8) trade references collected and checked for valid contacts and account numbers, and (9) press and showhouse recognition. Each check returns structured evidence.",
+    a: "Nine checks run in parallel against authoritative sources: (1) EIN and business entity validated against IRS records, (2) sales tax ID format and active registration across 28 states, (3) professional memberships in ASID, NCIDQ, NKBA, ICAA, and RESA, (4) website and online presence consistent with an active design practice, (5) Instagram and portfolio evidence of a client-facing practice, (6) state interior-design license in the 8 states with practice acts and NCARB cross-reference for architecture, (7) resale certificate validity and signature, (8) trade references collected and checked for valid contacts and account numbers, and (9) press and showhouse recognition. Each check returns structured evidence.",
   },
   {
     q: "How accurate is automated verification compared to manual review?",
@@ -88,7 +88,7 @@ const CHECKS: Array<{ title: string; body: ReactNode }> = [
   },
   {
     title: "Professional memberships",
-    body: "Live directory checks against ASID, AIA, NCIDQ, NKBA, and ICAA. Returns membership tier and verification timestamp—not a screenshot the designer uploaded.",
+    body: "Live directory checks against ASID, NCIDQ, NKBA, ICAA and RESA. Returns membership tier and verification timestamp—not a screenshot the designer uploaded.",
   },
   {
     title: "Website & online presence",
