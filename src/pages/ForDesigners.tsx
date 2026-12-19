@@ -703,7 +703,8 @@ function VerifiedProfile() {
               </h2>
               <p className="max-w-[460px]" style={{ fontFamily: "Inter, sans-serif", fontSize: "1rem", lineHeight: 1.75, color: "rgba(255,255,255,0.8)" }}>
                 Your EIN confirmed against IRS records. Your license validated with the
-                state board. Your memberships checked against ASID, NCIDQ, NKBA, ICAA, and RESA directories.
+                state board. Your memberships checked against ASID, NCIDQ, NKBA, ICAA, and RESA directories, and your
+                California CID confirmed with CCIDC.
                 Everything that makes your certificates and applications credible—verified
                 once and stored in one place.
               </p>
@@ -724,7 +725,7 @@ function VerifiedProfile() {
             { label: "EIN number", detail: "Verified against IRS records—building the credibility that gets you approved faster.", badge: "Verified" },
             { label: "Professional licenses", detail: "Interior design licenses checked against state boards in NY, FL, GA, IL, LA, NV, TX, and DC. Architecture licenses validated against NCARB.", badge: "Verified" },
             { label: "Sales tax registrations", detail: "Verified directly with 28 states. Stored so your certificates are always pre-filled correctly.", badge: "Verified" },
-            { label: "Professional memberships", detail: "ASID, NCIDQ, NKBA, ICAA, RESA—if you're a member, we'll make sure it counts.", badge: "Verified" },
+            { label: "Memberships & certifications", detail: "ASID, NCIDQ, NKBA, ICAA, RESA, and California's CID register—if you hold it, we'll make sure it counts.", badge: "Verified" },
             { label: "Website & online presence", detail: "Active, credible web presence consistent with a working design practice.", badge: "Verified" },
             { label: "Press recognition & showhouse participation", detail: "Matched against thousands of showhouse participants and press coverage across major design publications.", badge: "Enriched" },
           ].map((item) => (
