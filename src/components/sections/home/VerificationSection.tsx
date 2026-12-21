@@ -12,7 +12,7 @@ export function VerificationSection() {
   const checks = [
     { label: "EIN / Business entity", detail: "Verified against IRS records—with business name match." },
     { label: "Sales tax ID", detail: "State-specific format validation in all states and active registration check in 28 states" },
-    { label: "Professional memberships", detail: "ASID, NCIDQ, NKBA, ICAA and RESA—verified against each organization's public member directory" },
+    { label: "Memberships & certifications", detail: "ASID, NCIDQ, NKBA, ICAA and RESA—verified against each organization's public member directory—plus California's Certified Interior Designer register (CCIDC), checked for current standing" },
     { label: "Website & online presence", detail: "Active, credible web presence consistent with a working design practice" },
     { label: "Instagram / portfolio", detail: "Evidence of an active, client-facing design practice" },
     { label: "License verification (where required)", detail: "Interior design license verified in the 8 states with practice acts; architecture licenses cross-referenced with NCARB records." },
